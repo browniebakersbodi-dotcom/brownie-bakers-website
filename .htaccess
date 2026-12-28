@@ -1,0 +1,80 @@
+AddDefaultCharset UTF-8
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(self), microphone=(), camera=()"
+    Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+    Header always set X-Permitted-Cross-Domain-Policies "none"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+</IfModule>
+
+# Block direct HTTP access to backup, archive, source, script, log, and secret files
+<FilesMatch "\.(bak[0-9A-Za-z_-]*|old|orig|tmp|swp|log|zip|keystore|aab|env|ini|sh|sql|py|pyc|bat|md|txt)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block sensitive internal directories (move private/ outside public_html in prod)
+    RewriteRule ^(private|backend/config|backend/services|_archive_remove_before_deploy|frontend/staff/agent)(/|$) - [F,L]
+    RewriteRule (^|/)__pycache__(/|$) - [F,L]
+
+    # Allow .well-known/assetlinks.json for Android TWA
+    RewriteRule ^\.well-known/ - [L]
+
+    # Customer storefront routes
+    RewriteRule ^$ frontend/customer/index.html [L]
+    RewriteRule ^index\.html$ frontend/customer/index.html [L]
+    RewriteRule ^brownie-bakers-website\.html$ frontend/customer/brownie-bakers-website.html [L]
+
+    # Staff PWA / APK routes
+    RewriteRule ^staff\.html$ frontend/staff/staff.html [L]
+    RewriteRule ^kot-agent-download$ frontend/staff/kot-agent-download.bin [L,T=application/zip]
+    RewriteRule ^owner-admin\.html$ frontend/staff/staff.html [L]
+    RewriteRule ^staff-manifest\.json$ frontend/staff/staff-manifest.json [L]
+    RewriteRule ^staff-sw\.js$ frontend/staff/staff-sw.js [L]
+    RewriteRule ^bb-staff\.apk$ frontend/staff/bb-staff.apk [L]
+    RewriteRule ^(staff-icon-(?:180|192|512)\.png)$ frontend/staff/icons/$1 [L]
+
+    # Owner dashboard route
+    RewriteRule ^owner\.html$ frontend/owner/owner.html [L]
+
+    # Legal policy pages
+    RewriteRule ^((?:terms|privacy|refund|cancellation)\.html)$ frontend/legal/$1 [L]
+
+    # Frontend CSS & JS assets (preserves existing root-relative URLs)
+    RewriteRule ^((?:mobile|zomato-ui)\.css)$ frontend/assets/css/$1 [L]
+    RewriteRule ^((?:checkout-v28|refer27|lang|cake-photo|kot|ai-google-search|zomato-ui)\.js)$ frontend/assets/js/$1 [L]
+
+    # Backend API endpoints
+    RewriteRule ^((?:order|login|staff-orders|staff-dashboard|owner-orders|create-razorpay-order|cake-search)\.php)$ backend/api/$1 [L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<FilesMatch "\.(jpg|jpeg|png|webp|css|js|svg|woff2)$">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "public, max-age=2592000, immutable"
+    </IfModule>
+</FilesMatch>
+
+<FilesMatch "\.(html|htm)$">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </IfModule>
+</FilesMatch>

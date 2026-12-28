@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "in.browniebakers.staff",
+        "sha256_cert_fingerprints": ["25:4D:DE:F0:39:23:C0:12:FE:C0:B1:A2:D6:9D:DD:6D:F0:CB:D7:50:2E:0B:07:79:01:45:9C:4E:2C:9A:4B:EC"]
+      }
+    }]

@@ -1,0 +1,5 @@
+backend/config/config.php
+.env
+*.apk
+private/
+orders-private/

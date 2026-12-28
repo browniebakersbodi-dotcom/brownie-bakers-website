@@ -1,0 +1,1 @@
+self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(clients.claim()));self.addEventListener('fetch',e=>{if(e.request.url.includes('staff-orders.php'))return;e.respondWith(fetch(e.request).catch(()=>caches.match('/staff.html')));});

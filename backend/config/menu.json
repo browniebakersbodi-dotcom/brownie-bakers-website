@@ -1,0 +1,777 @@
+{
+   "24 k gold cake" : {
+      "category" : "Made to be remembered",
+      "name" : "24 K Gold Cake",
+      "prices" : [
+         3999
+      ]
+   },
+   "bar45 dark couverture belgium chocolate cake" : {
+      "category" : "Made to be remembered",
+      "name" : "BAR45 Dark Couverture Belgium Chocolate Cake",
+      "prices" : [
+         1999
+      ]
+   },
+   "barbie cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Barbie Cake",
+      "prices" : [
+         450
+      ]
+   },
+   "bbq burger" : {
+      "category" : "Burgers",
+      "name" : "BBQ Burger",
+      "prices" : [
+         149
+      ]
+   },
+   "bbq chicken" : {
+      "category" : "Non-veg pizza",
+      "name" : "BBQ Chicken",
+      "prices" : [
+         210,
+         399,
+         499
+      ]
+   },
+   "belgium chocolate truffle cake" : {
+      "category" : "Chocolate cakes",
+      "name" : "Belgium Chocolate Truffle Cake",
+      "prices" : [
+         669,
+         1398
+      ]
+   },
+   "bento cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Bento Cake",
+      "prices" : [
+         399
+      ]
+   },
+   "biscoff cake" : {
+      "category" : "Signature cakes",
+      "name" : "Biscoff Cake",
+      "prices" : [
+         899,
+         1598
+      ]
+   },
+   "biscoff milkshake" : {
+      "category" : "Desserts",
+      "name" : "Biscoff Milkshake",
+      "prices" : [
+         149
+      ]
+   },
+   "black forest" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Black Forest",
+      "prices" : [
+         399,
+         799
+      ]
+   },
+   "blackcurrant" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Blackcurrant",
+      "prices" : [
+         449,
+         849
+      ]
+   },
+   "blueberry" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Blueberry",
+      "prices" : [
+         449,
+         849
+      ]
+   },
+   "brownie" : {
+      "category" : "Desserts",
+      "name" : "Brownie",
+      "prices" : [
+         89
+      ]
+   },
+   "brownie truffle" : {
+      "category" : "Signature cakes",
+      "name" : "Brownie Truffle",
+      "prices" : [
+         599,
+         1099
+      ]
+   },
+   "brownie with ice cream" : {
+      "category" : "Desserts",
+      "name" : "Brownie with Ice Cream",
+      "prices" : [
+         149
+      ]
+   },
+   "car cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Car Cake",
+      "prices" : [
+         549
+      ]
+   },
+   "cheese loaded fries" : {
+      "category" : "French fries",
+      "name" : "Cheese Loaded Fries",
+      "prices" : [
+         139
+      ]
+   },
+   "cheese penne pasta" : {
+      "category" : "Pasta",
+      "name" : "Cheese Penne Pasta",
+      "prices" : [
+         220
+      ]
+   },
+   "cheesecake" : {
+      "category" : "Desserts",
+      "name" : "Cheesecake",
+      "prices" : [
+         149
+      ]
+   },
+   "cheesy chicken" : {
+      "category" : "Non-veg pizza",
+      "name" : "Cheesy Chicken",
+      "prices" : [
+         159,
+         309,
+         409
+      ]
+   },
+   "chicken & egg mixed sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Chicken & Egg Mixed Sandwich",
+      "prices" : [
+         139
+      ]
+   },
+   "chicken burger" : {
+      "category" : "Burgers",
+      "name" : "Chicken Burger",
+      "prices" : [
+         119
+      ]
+   },
+   "chicken patty sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Chicken Patty Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "chicken tikka" : {
+      "category" : "Non-veg pizza",
+      "name" : "Chicken Tikka",
+      "prices" : [
+         220,
+         370,
+         499
+      ]
+   },
+   "chicken tikka sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Chicken Tikka Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "chocolate biscoff cake with gold leaf" : {
+      "category" : "Made to be remembered",
+      "name" : "Chocolate Biscoff Cake with Gold Leaf",
+      "prices" : [
+         2999
+      ]
+   },
+   "chocolate truffle" : {
+      "category" : "Chocolate cakes",
+      "name" : "Chocolate Truffle",
+      "prices" : [
+         549,
+         1099
+      ]
+   },
+   "cookies" : {
+      "category" : "Pastry & bakes",
+      "name" : "Cookies",
+      "prices" : [
+         99
+      ]
+   },
+   "corn sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Corn Sandwich",
+      "prices" : [
+         99
+      ]
+   },
+   "crispy chicken burger" : {
+      "category" : "Burgers",
+      "name" : "Crispy Chicken Burger",
+      "prices" : [
+         150
+      ]
+   },
+   "crispy chicken loaded fries" : {
+      "category" : "French fries",
+      "name" : "Crispy Chicken Loaded Fries",
+      "prices" : [
+         169
+      ]
+   },
+   "crispy chicken sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Crispy Chicken Sandwich",
+      "prices" : [
+         149
+      ]
+   },
+   "dark choco chips" : {
+      "category" : "Nuts cakes",
+      "name" : "Dark Choco Chips",
+      "prices" : [
+         749,
+         1199
+      ]
+   },
+   "dark chocolate brownie" : {
+      "category" : "Desserts",
+      "name" : "Dark Chocolate Brownie",
+      "prices" : [
+         69
+      ]
+   },
+   "delicious choco vancho cake" : {
+      "category" : "Chocolate cakes",
+      "name" : "Delicious Choco Vancho Cake",
+      "prices" : [
+         559,
+         1260
+      ]
+   },
+   "delicious honey almond cake" : {
+      "category" : "Signature cakes",
+      "name" : "Delicious Honey Almond Cake",
+      "prices" : [
+         729,
+         1458
+      ]
+   },
+   "double chicken combo" : {
+      "category" : "Non-veg pizza",
+      "name" : "Double Chicken Combo",
+      "prices" : [
+         220,
+         399,
+         499
+      ]
+   },
+   "double decker burger" : {
+      "category" : "Burgers",
+      "name" : "Double Decker Burger",
+      "prices" : [
+         190
+      ]
+   },
+   "doughnut" : {
+      "category" : "Pastry & bakes",
+      "name" : "Doughnut",
+      "prices" : [
+         69
+      ]
+   },
+   "dummy wedding cake" : {
+      "category" : "Made to be remembered",
+      "name" : "Dummy Wedding Cake",
+      "prices" : [
+         3499
+      ]
+   },
+   "egg burger" : {
+      "category" : "Burgers",
+      "name" : "Egg Burger",
+      "prices" : [
+         99
+      ]
+   },
+   "egg with veg mixed sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Egg with Veg Mixed Sandwich",
+      "prices" : [
+         99
+      ]
+   },
+   "ferrero rocher cake" : {
+      "category" : "Chocolate cakes",
+      "name" : "Ferrero Rocher Cake",
+      "prices" : [
+         2199
+      ]
+   },
+   "fire theme cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Fire Theme Cake",
+      "prices" : [
+         499
+      ]
+   },
+   "fondant cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Fondant Cake",
+      "prices" : [
+         799,
+         1399
+      ]
+   },
+   "fondant toys" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Fondant Toys",
+      "prices" : [
+         249
+      ]
+   },
+   "french fries" : {
+      "category" : "French fries",
+      "name" : "French Fries",
+      "prices" : [
+         79
+      ]
+   },
+   "german forest" : {
+      "category" : "Fresh cream cakes",
+      "name" : "German Forest",
+      "prices" : [
+         499,
+         999
+      ]
+   },
+   "hot & spicy chicken sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Hot & Spicy Chicken Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "jar cake" : {
+      "category" : "Desserts",
+      "name" : "Jar Cake",
+      "prices" : [
+         149
+      ]
+   },
+   "korean bun" : {
+      "category" : "Pastry & bakes",
+      "name" : "Korean Bun",
+      "prices" : [
+         129
+      ]
+   },
+   "lovable butterscotch cake" : {
+      "category" : "Nuts cakes",
+      "name" : "Lovable Butterscotch Cake",
+      "prices" : [
+         559,
+         1118
+      ]
+   },
+   "margherita" : {
+      "category" : "Pure veg pizza",
+      "name" : "Margherita",
+      "prices" : [
+         129,
+         240,
+         320
+      ]
+   },
+   "mayo chicken sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Mayo Chicken Sandwich",
+      "prices" : [
+         119
+      ]
+   },
+   "milkshake" : {
+      "category" : "Desserts",
+      "name" : "Milkshake",
+      "prices" : [
+         70
+      ]
+   },
+   "milky chocolate truffle cake" : {
+      "category" : "Chocolate cakes",
+      "name" : "Milky Chocolate Truffle Cake",
+      "prices" : [
+         599,
+         1199
+      ]
+   },
+   "milky nuts" : {
+      "category" : "Nuts cakes",
+      "name" : "Milky Nuts",
+      "prices" : [
+         729,
+         1458
+      ]
+   },
+   "mojito" : {
+      "category" : "Desserts",
+      "name" : "Mojito",
+      "prices" : [
+         50
+      ]
+   },
+   "mousse" : {
+      "category" : "Desserts",
+      "name" : "Mousse",
+      "prices" : [
+         79
+      ]
+   },
+   "mushroom paneer combo" : {
+      "category" : "Pure veg pizza",
+      "name" : "Mushroom Paneer Combo",
+      "prices" : [
+         209,
+         419,
+         519
+      ]
+   },
+   "mushroom peri peri" : {
+      "category" : "Pure veg pizza",
+      "name" : "Mushroom Peri Peri",
+      "prices" : [
+         209,
+         409,
+         509
+      ]
+   },
+   "mushroom tikka" : {
+      "category" : "Pure veg pizza",
+      "name" : "Mushroom Tikka",
+      "prices" : [
+         209,
+         370,
+         490
+      ]
+   },
+   "mushroom tikka sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Mushroom Tikka Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "no bun burger" : {
+      "category" : "Burgers",
+      "name" : "No Bun Burger",
+      "prices" : [
+         199
+      ]
+   },
+   "paneer burger" : {
+      "category" : "Burgers",
+      "name" : "Paneer Burger",
+      "prices" : [
+         119
+      ]
+   },
+   "paneer mayo sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Paneer Mayo Sandwich",
+      "prices" : [
+         109
+      ]
+   },
+   "paneer peri peri" : {
+      "category" : "Pure veg pizza",
+      "name" : "Paneer Peri Peri",
+      "prices" : [
+         209,
+         409,
+         509
+      ]
+   },
+   "paneer peri peri loaded fries" : {
+      "category" : "French fries",
+      "name" : "Paneer Peri Peri Loaded Fries",
+      "prices" : [
+         159
+      ]
+   },
+   "paneer tikka" : {
+      "category" : "Pure veg pizza",
+      "name" : "Paneer Tikka",
+      "prices" : [
+         209,
+         370,
+         490
+      ]
+   },
+   "paneer tikka sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Paneer Tikka Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "panna cotta" : {
+      "category" : "Desserts",
+      "name" : "Panna Cotta",
+      "prices" : [
+         79
+      ]
+   },
+   "pastry" : {
+      "category" : "Pastry & bakes",
+      "name" : "Pastry",
+      "prices" : [
+         99
+      ]
+   },
+   "penne arrabbiata" : {
+      "category" : "Pasta",
+      "name" : "Penne Arrabbiata",
+      "prices" : [
+         220
+      ]
+   },
+   "peri peri chicken" : {
+      "category" : "Non-veg pizza",
+      "name" : "Peri Peri Chicken",
+      "prices" : [
+         220,
+         399,
+         499
+      ]
+   },
+   "peri peri chicken loaded fries" : {
+      "category" : "French fries",
+      "name" : "Peri Peri Chicken Loaded Fries",
+      "prices" : [
+         159
+      ]
+   },
+   "peri peri chicken sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Peri Peri Chicken Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "peri peri fries" : {
+      "category" : "French fries",
+      "name" : "Peri Peri Fries",
+      "prices" : [
+         99
+      ]
+   },
+   "peri peri mushroom sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Peri Peri Mushroom Sandwich",
+      "prices" : [
+         139
+      ]
+   },
+   "peri peri paneer sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Peri Peri Paneer Sandwich",
+      "prices" : [
+         129
+      ]
+   },
+   "photo cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Photo Cake",
+      "prices" : [
+         299,
+         399
+      ]
+   },
+   "pinata cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Pinata Cake",
+      "prices" : [
+         999
+      ]
+   },
+   "pineapple" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Pineapple",
+      "prices" : [
+         369,
+         699
+      ]
+   },
+   "pull me up cake" : {
+      "category" : "Custom cake & add-ons",
+      "name" : "Pull Me Up Cake",
+      "prices" : [
+         699
+      ]
+   },
+   "red sauce pasta" : {
+      "category" : "Pasta",
+      "name" : "Red Sauce Pasta",
+      "prices" : [
+         220
+      ]
+   },
+   "red velvet" : {
+      "category" : "Special flavours",
+      "name" : "Red Velvet",
+      "prices" : [
+         549,
+         1099
+      ]
+   },
+   "red velvet with blueberry" : {
+      "category" : "Special flavours",
+      "name" : "Red Velvet with Blueberry",
+      "prices" : [
+         549,
+         1198
+      ]
+   },
+   "red velvet with white chocolate" : {
+      "category" : "Special flavours",
+      "name" : "Red Velvet with White Chocolate",
+      "prices" : [
+         549,
+         1299
+      ]
+   },
+   "sizzling brownie" : {
+      "category" : "Desserts",
+      "name" : "Sizzling Brownie",
+      "prices" : [
+         249
+      ]
+   },
+   "special fudge nuts cake" : {
+      "category" : "Signature cakes",
+      "name" : "Special Fudge Nuts Cake",
+      "prices" : [
+         649,
+         1298
+      ]
+   },
+   "special milky nuts" : {
+      "category" : "Signature cakes",
+      "name" : "Special Milky Nuts",
+      "prices" : [
+         649,
+         1298
+      ]
+   },
+   "special rasamalai cake" : {
+      "category" : "Signature cakes",
+      "name" : "Special Rasamalai Cake",
+      "prices" : [
+         799,
+         1598
+      ]
+   },
+   "strawberry" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Strawberry",
+      "prices" : [
+         369,
+         699
+      ]
+   },
+   "tandoori burger" : {
+      "category" : "Burgers",
+      "name" : "Tandoori Burger",
+      "prices" : [
+         119
+      ]
+   },
+   "triple chicken" : {
+      "category" : "Non-veg pizza",
+      "name" : "Triple Chicken",
+      "prices" : [
+         229,
+         409,
+         509
+      ]
+   },
+   "vanilla" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Vanilla",
+      "prices" : [
+         369,
+         699
+      ]
+   },
+   "veg delight" : {
+      "category" : "Pure veg pizza",
+      "name" : "Veg Delight",
+      "prices" : [
+         149,
+         299,
+         399
+      ]
+   },
+   "veg loaded sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Veg Loaded Sandwich",
+      "prices" : [
+         89
+      ]
+   },
+   "veg mayo sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Veg Mayo Sandwich",
+      "prices" : [
+         89
+      ]
+   },
+   "veg patty sandwich" : {
+      "category" : "Sandwiches",
+      "name" : "Veg Patty Sandwich",
+      "prices" : [
+         109
+      ]
+   },
+   "veggie burger" : {
+      "category" : "Burgers",
+      "name" : "Veggie Burger",
+      "prices" : [
+         80
+      ]
+   },
+   "white forest" : {
+      "category" : "Fresh cream cakes",
+      "name" : "White Forest",
+      "prices" : [
+         399,
+         799
+      ]
+   },
+   "yummy gulab jamun cake" : {
+      "category" : "Fresh cream cakes",
+      "name" : "Yummy Gulab Jamun Cake",
+      "prices" : [
+         479,
+         999
+      ]
+   },
+   "yummy white chocolate cake" : {
+      "category" : "Chocolate cakes",
+      "name" : "Yummy White Chocolate Cake",
+      "prices" : [
+         549,
+         1099
+      ]
+   }
+}

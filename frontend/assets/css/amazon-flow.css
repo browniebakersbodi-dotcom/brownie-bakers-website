@@ -1,0 +1,17 @@
+/* Amazon-style mobile flow: Home / You / Cart / Menu / AI, each full page */
+@media(max-width:900px){
+ .tabbar-in{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+ #bbCartModal{align-items:stretch!important;padding-bottom:0!important}
+ #bbCartModal>div{max-width:none!important;max-height:none!important;height:100dvh;border-radius:0!important;padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
+ #bb-menu-page{position:fixed;inset:0;bottom:0;z-index:2147482000;background:#fff;display:none;flex-direction:column;font-family:system-ui,sans-serif}
+ #bb-menu-page.open{display:flex}
+ #bb-menu-page .mp-head{padding:16px;font-size:20px;font-weight:800;background:#f3e8ff}
+ #bb-menu-page .mp-body{flex:1;display:flex;min-height:0;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ #bb-menu-page .mp-rail{width:92px;flex:none;overflow-y:auto;background:#f7f2ff;border-right:1px solid #e6d9f5}
+ #bb-menu-page .mp-rail button{display:block;width:100%;padding:14px 6px;border:0;background:none;font-size:12px;text-align:center;cursor:pointer}
+ #bb-menu-page .mp-rail button.on{background:#fff;font-weight:800;color:#6d28a8;border-left:4px solid #6d28a8}
+ #bb-menu-page .mp-grid{flex:1;overflow-y:auto;padding:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-content:start}
+ #bb-menu-page .mp-grid button{border:0;background:none;font-size:12px;cursor:pointer;text-align:center}
+ #bb-menu-page .mp-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+}
+@media(min-width:901px){#bb-menu-page{display:none!important}}

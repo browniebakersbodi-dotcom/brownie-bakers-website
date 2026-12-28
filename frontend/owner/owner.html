@@ -1,0 +1,181 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Owner Report — Brownie Bakers</title><style>html,body{overflow-x:hidden}body{font-family:system-ui,Arial,sans-serif;background:#f4f6fb;color:#17233b;margin:0;display:flex;-webkit-text-size-adjust:100%}header{background:#1f4fd8;color:#fff;padding:18px}main{max-width:900px;margin:auto;padding:16px;flex:1;max-width:none;min-width:0}h1{margin:0}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #0001;overflow-x:auto;-webkit-overflow-scrolling:touch}input,button{font-size:16px;padding:11px 14px;border-radius:9px;border:1px solid #ccd6e8;min-height:44px;box-sizing:border-box}button{background:#1f4fd8;color:#fff;border:0;font-weight:700;margin:3px;touch-action:manipulation}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.stat{background:#fff;border-radius:14px;padding:15px;box-shadow:0 2px 10px #0001}.stat b{font-size:24px;display:block;color:#1f4fd8}table{width:100%;border-collapse:collapse;min-width:340px}td,th{padding:9px;border-bottom:1px solid #e6ebf5;text-align:left;font-size:14px}.bar{height:12px;background:#e8eefc;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#1f4fd8}a{color:#1f4fd8;font-weight:700;margin-right:12px}pre{white-space:pre-wrap;word-break:break-word;background:#f4f6fb;padding:10px;border-radius:9px;max-height:180px;overflow:auto}@media print{button,input{display:none}}aside{width:230px;flex:none;background:#0b1226;color:#dbe4ff;min-height:100vh;padding:16px;box-sizing:border-box}aside a{display:block;color:#dbe4ff;text-decoration:none;padding:10px;border-radius:9px}aside a.on{background:#26356e;color:#fff}aside small{color:#8fa0c8;letter-spacing:1px}.chip{display:inline-block;border:1px solid #ccd6e8;border-radius:99px;padding:7px 14px;margin:3px;background:#fff;font-size:13px}.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));background:#fff;border:1px solid #e6ebf5;border-radius:12px;overflow:hidden}.cats div{padding:14px;border-right:1px solid #e6ebf5}.cats h3{color:#7a8db5;font-size:14px}.cats a{display:block;color:#17233b;text-decoration:none;padding:9px 0}.star{color:#f5b301;float:right}@media(max-width:700px){aside{display:none}header{padding:14px 16px}header h1{font-size:22px}main{padding:12px}.card{padding:13px}.card input,.card button{width:100%;margin:4px 0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat b{font-size:20px}.cats div{border-right:0;border-bottom:1px solid #e6ebf5}}</style></head><body>
+<aside><b>BROWNIE BAKER'S</b><br><small>OWNER</small><p><a href="/">Dashboard</a><a href="/staff.html">Staff Orders</a><a class="on" href="/owner.html">Reports</a><a href="https://dashboard.razorpay.com/">Payments</a><a href="https://hpanel.hostinger.com/">Hostinger</a></p><small>GENERAL</small><a href="/">Website</a><a href="/bb-staff.apk">Staff App</a></aside><div style="flex:1"><header><h1>📒 Brownie Bakers</h1><p>Owner Report · Sales · Payments · Orders</p></header><main>
+<div class="card"><input id="pin" type="password" placeholder="Owner password" autocomplete="current-password"> <button onclick="load()">View report</button> <button onclick="csv()">Download CSV</button> <button onclick="window.print()">Print</button><p id="msg"></p><p><a href="/">Website</a><a href="/staff.html">Staff orders</a><a href="https://dashboard.razorpay.com/" target="_blank" rel="noopener noreferrer">Razorpay</a><a href="https://hpanel.hostinger.com/" target="_blank" rel="noopener noreferrer">Hostinger</a></p></div>
+<div class="card"><b>Filter By</b> <span class="chip">Date</span><span class="chip">Payment Collection</span><span class="chip">Summary</span><span class="chip">Invoice Details</span></div><div class="cats"><div><h3>☆ Favourite</h3><a href="#datesec">Date-wise Report <span class="star">★</span></a><a href="#paysec">Payment Report <span class="star">★</span></a><a href="#salessec">Sales Summary <span class="star">★</span></a></div><div><h3>▤ Transaction</h3><a href="#ordersec">Recent Orders</a><a href="#paysec">Cash and Bank Report</a></div><div><h3>▦ Summary</h3><a href="#datesec">Day-wise Sales</a><a href="#itemsec">Item-wise Sales</a><a href="#loginsec">Logged-in Customers</a><a href="#partysec">Party-wise Sales</a><a href="#salessec">Bill Amount Summary</a></div></div><br><div class="grid"><div class="stat">Total sales<b id="sales">-</b></div><div class="stat">Orders<b id="count">-</b></div><div class="stat">Average bill<b id="avg">-</b></div><div class="stat">Highest bill<b id="high">-</b></div></div>
+<div class="card"><h2 id="datesec">Date-wise report</h2><table><tr><th>Date</th><th>Orders</th><th>Sales</th><th>Average</th></tr><tbody id="dates"></tbody></table></div><div class="card"><h2 id="loginsec">Logged-in Customers</h2><table><tr><th>Name</th><th>Mobile</th><th>Last login / order</th><th>Orders</th><th>Sales</th></tr><tbody id="logins"></tbody></table></div><div class="card"><h2 id="itemsec">Item-wise Sales</h2><table><tr><th>Item</th><th>Qty</th><th>Sales</th></tr><tbody id="items"></tbody></table></div><div class="card"><h2 id="partysec">Party-wise Sales</h2><table><tr><th>Party</th><th>Orders</th><th>Sales</th></tr><tbody id="parties"></tbody></table></div><div class="card"><h2 id="paysec">Payment report</h2><div id="pay"></div></div>
+<div class="card"><h2 id="salessec">Sales report</h2><table><tr><th>Bill amount</th><th>Orders</th><th>Sales</th></tr><tbody id="bands"></tbody></table></div>
+<div class="card"><h2 id="ordersec">Recent orders</h2><div id="list"></div></div>
+<script>
+var ORD = [];
+function esc(v) {
+  return String(v == null ? "" : v).replace(/[&<>"']/g, function(c) {
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function csvCell(v) {
+  var s = String(v == null ? "" : v);
+  if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+  return '"' + s.replace(/"/g, '""') + '"';
+}
+function money(n) {
+  return "₹" + Math.round(n).toLocaleString("en-IN");
+}
+async function load() {
+  msg.textContent = "Loading...";
+  try {
+    var r = await fetch("/owner-orders.php", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({pin: pin.value})
+    });
+    var d = await r.json();
+    if (!d.ok) {
+      msg.textContent = d.error || "Wrong password";
+      return;
+    }
+    ORD = d.orders || [];
+    var total = 0, high = 0, pays = {}, band = {};
+    ORD.forEach(function(x) {
+      var a = parseFloat(x.amount) || 0;
+      total += a;
+      high = Math.max(high, a);
+      var p = x.payment_method || "Other";
+      pays[p] = (pays[p] || 0) + a;
+      var b = a < 200 ? "Under ₹200" : a < 500 ? "₹200–499" : a < 1000 ? "₹500–999" : "₹1000+";
+      band[b] = band[b] || [0, 0];
+      band[b][0]++;
+      band[b][1] += a;
+    });
+    sales.textContent = money(total);
+    count.textContent = ORD.length;
+    avg.textContent = money(ORD.length ? total / ORD.length : 0);
+    document.getElementById("high").textContent = money(high);
+
+    pay.innerHTML = Object.keys(pays).map(function(p) {
+      var pc = total ? Math.round(pays[p] / total * 100) : 0;
+      return "<p><b>" + esc(p) + "</b> · " + esc(money(pays[p])) + " · " + pc + "%</p><div class=bar><i style=\"width:" + pc + "%\"></i></div>";
+    }).join("");
+
+    var byDate = {};
+    ORD.forEach(function(x) {
+      var dt = String(x.received_at || x.date || "Unknown").slice(0, 10);
+      byDate[dt] = byDate[dt] || [0, 0];
+      byDate[dt][0]++;
+      byDate[dt][1] += parseFloat(x.amount) || 0;
+    });
+    dates.innerHTML = Object.keys(byDate).sort().reverse().map(function(dt) {
+      return "<tr><td>" + esc(dt) + "</td><td>" + byDate[dt][0] + "</td><td>" + esc(money(byDate[dt][1])) + "</td><td>" + esc(money(byDate[dt][1] / byDate[dt][0])) + "</td></tr>";
+    }).join("");
+
+    var byItem = {}, byParty = {};
+    ORD.forEach(function(x) {
+      var f = x.fields || {};
+      var mob = f["10-digit mobile number"] || x.phone || "";
+      var party = (f["Your name"] || x.name || "Walk-in") + (mob ? " · " + mob : "");
+      byParty[party] = byParty[party] || [0, 0];
+      byParty[party][0]++;
+      byParty[party][1] += parseFloat(x.amount) || 0;
+      (x.items || []).forEach(function(i) {
+        var n = i.name || String(i);
+        byItem[n] = byItem[n] || [0, 0];
+        byItem[n][0] += parseFloat(i.qty) || 1;
+        byItem[n][1] += (parseFloat(i.price) || 0) * (parseFloat(i.qty) || 1);
+      });
+    });
+    items.innerHTML = Object.keys(byItem).sort(function(a, b) {
+      return byItem[b][1] - byItem[a][1];
+    }).map(function(n) {
+      return "<tr><td>" + esc(n) + "</td><td>" + esc(byItem[n][0]) + "</td><td>" + esc(money(byItem[n][1])) + "</td></tr>";
+    }).join("") || "<tr><td colspan=3>Item data will appear from new orders</td></tr>";
+
+    parties.innerHTML = Object.keys(byParty).sort(function(a, b) {
+      return byParty[b][1] - byParty[a][1];
+    }).map(function(n) {
+      return "<tr><td>" + esc(n) + "</td><td>" + byParty[n][0] + "</td><td>" + esc(money(byParty[n][1])) + "</td></tr>";
+    }).join("");
+
+    var cust = {};
+    (d.logins || []).forEach(function(x) {
+      var k = (x.name || "") + "|" + (x.mobile || "");
+      cust[k] = cust[k] || {name: x.name || "", mobile: x.mobile || "", last: x.received_at || "", orders: 0, sales: 0};
+      if (String(x.received_at) > String(cust[k].last)) cust[k].last = x.received_at;
+    });
+    ORD.forEach(function(x) {
+      var f = x.fields || {};
+      var name = f["Your name"] || x.name || "";
+      var mob = f["10-digit mobile number"] || x.phone || "";
+      if (name || mob) {
+        var k = name + "|" + mob;
+        cust[k] = cust[k] || {name: name, mobile: mob, last: x.received_at || "", orders: 0, sales: 0};
+        cust[k].orders++;
+        cust[k].sales += parseFloat(x.amount) || 0;
+        if (String(x.received_at) > String(cust[k].last)) cust[k].last = x.received_at;
+      }
+    });
+    logins.innerHTML = Object.values(cust).sort(function(a, b) {
+      return String(b.last).localeCompare(String(a.last));
+    }).map(function(c) {
+      return "<tr><td>" + esc(c.name) + "</td><td>" + esc(c.mobile) + "</td><td>" + esc(String(c.last).slice(0, 16).replace("T", " ")) + "</td><td>" + c.orders + "</td><td>" + esc(money(c.sales)) + "</td></tr>";
+    }).join("") || "<tr><td colspan=5>No logins yet</td></tr>";
+
+    bands.innerHTML = Object.keys(band).map(function(b) {
+      return "<tr><td>" + esc(b) + "</td><td>" + band[b][0] + "</td><td>" + esc(money(band[b][1])) + "</td></tr>";
+    }).join("");
+
+    list.innerHTML = "";
+    ORD.slice().reverse().forEach(function(x, i) {
+      var div = document.createElement("div");
+      var p = document.createElement("p");
+      var strong = document.createElement("b");
+      strong.textContent = "#" + (ORD.length - i) + " · " + money(parseFloat(x.amount) || 0);
+      p.appendChild(strong);
+      p.appendChild(document.createTextNode(" · " + (x.payment_method || "") + (x.payment_id ? " · " + x.payment_id : "")));
+      div.appendChild(p);
+      var pre = document.createElement("pre");
+      pre.textContent = (x.summary || "").slice(0, 600);
+      div.appendChild(pre);
+      list.appendChild(div);
+    });
+    msg.textContent = "Report ready";
+  } catch (e) {
+    msg.textContent = "Failed to load report";
+  }
+}
+function csv() {
+  var rows = [["order", "date", "amount", "payment_method", "payment_id"]];
+  ORD.forEach(function(x, i) {
+    rows.push([i + 1, x.received_at || "", x.amount, x.payment_method || "", x.payment_id || ""]);
+  });
+  var body = rows.map(function(r) { return r.map(csvCell).join(","); }).join("\n");
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([body], {type: "text/csv;charset=utf-8"}));
+  a.download = "brownie-bakers-report.csv";
+  a.click();
+}
+</script></main></div><script id="bb-owner-recent">(function(){
+function el(id){return document.getElementById(id)}
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function ist(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
+function pick(o,ks){for(var i=0;i<ks.length;i++){if(o&&o[ks[i]])return o[ks[i]]}var f=(o&&o.fields)||{};for(var i=0;i<ks.length;i++){if(f[ks[i]])return f[ks[i]];var lk=ks[i].toLowerCase();for(var k in f){if(k.toLowerCase()===lk&&f[k])return f[k]}}var t=(o&&typeof o.summary==='string')?o.summary:'';var labels={'customer_name':['Customer Name','Customer','Name','Party Name'],'name':['Customer Name','Name'],'phone':['Mobile Number','Phone Number','Mobile','Phone','Contact'],'mobile':['Mobile Number','Mobile'],'created_at':['Received','Order Date'],'received_at':['Received']};for(var i=0;i<ks.length;i++){var ls=labels[ks[i]]||[];for(var j=0;j<ls.length;j++){var m=t.match(new RegExp('(?:^|\\n)\\s*'+ls[j]+'\\s*[:\\-]\\s*([^\\n|]+)','i'));if(m)return m[1].trim()}}return''}
+async function loadRecent(mode){
+ var pw=el('pin')?el('pin').value:''; var list=el('list'); if(!list)return;
+ if(!pw){list.innerHTML='<p>Enter owner password above, then choose Today / Yesterday / Custom.</p>';return}
+ list.innerHTML='<p>Loading recent orders…</p>';
+ try{var r=await fetch('/owner-orders.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin:pw,password:pw})});var j=await r.json();
+ if(!j.ok)throw new Error(j.error||'Could not load orders');
+ var target=mode==='today'?ist(new Date()):mode==='yesterday'?ist(new Date(Date.now()-864e5)):(el('bbCustomDate')?el('bbCustomDate').value:'');
+ var orders=(j.orders||[]).filter(function(o){if(!target)return true;var d=new Date(String(pick(o,['received_at','created_at','created','date','order_date'])).replace(' ','T'));return !isNaN(d)&&ist(d)===target});
+ orders.sort(function(a,b){return String(pick(b,['created_at','created','date'])).localeCompare(String(pick(a,['created_at','created','date'])))})
+ list.innerHTML=orders.length?orders.map(function(o){var items=o.items||o.cart||[];if(typeof items==='string'){try{items=JSON.parse(items)}catch(e){items=[{name:items,qty:1}]}}
+ var it=(Array.isArray(items)?items:[]).map(function(i){return esc((i.qty||i.quantity||1)+' x '+(i.name||i.item||i.title||'Item'))}).join(', ');
+ return '<div style="background:#fff;border:1px solid #e4d7fb;border-radius:14px;padding:14px;margin:10px 0"><b>'+esc(pick(o,['customer_name','party_name','name','customer','full_name'])||'Guest')+'</b> · '+esc(pick(o,['phone','mobile','contact','customer_phone','mobile_number','phone_number','whatsapp']))+'<br>'+it+'<br><b>₹'+esc(pick(o,['total','grand_total','amount'])||0)+'</b></div>'}).join(''):'<p>No orders for this date.</p>';
+ }catch(e){list.innerHTML='<p>'+esc(e.message)+'</p>'}
+}
+function init(){var sec=el('ordersec')||el('list');if(!sec||el('bbRecentTools'))return;
+ var d=document.createElement('div');d.id='bbRecentTools';d.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:12px 0';
+ d.innerHTML='<button type="button" data-m="today">Today</button><button type="button" data-m="yesterday">Yesterday</button><input type="date" id="bbCustomDate"><button type="button" data-m="custom">Custom</button><a href="/staff.html#staff" style="background:#4b1d7a;color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700">Staff Management / Create Staff</a>';
+ sec.parentNode.insertBefore(d,sec);
+ d.addEventListener('click',function(e){var b=e.target.closest('button');if(b)loadRecent(b.dataset.m)});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();setTimeout(init,800);
+})();</script><script defer src="/frontend/assets/js/owner-clean-v30.js?v=30"></script></body></html>
